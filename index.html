@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahakal Tour & Travels | Premium Taxi & Himachal Tour Packages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-svg">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                <path class="mountain" d="M10 100 L35 40 L55 65 L75 25 L95 60 L110 45 L115 100 Z" />
+                <circle class="sun" cx="85" cy="35" r="10" />
+                <path class="road" d="M10 100 Q 60 90 115 100" />
+            </svg>
+        </div>
+        <div class="loader-text">
+            <h2>Mahakal</h2>
+            <p>Tour &amp; Travels</p>
+        </div>
+        <div class="loader-bar"><span></span></div>
+    </div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">Mahakal<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#fleet">Fleet</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#contact" class="nav-cta">Book Now</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-slider" id="heroSlider">
+                <div class="slide active">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&q=80" alt="Himalayan mountains" />
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=1600&q=80" alt="Manali snow" />
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600&q=80" alt="Mountain road" />
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600&q=80" alt="Mountain peaks" />
+                </div>
+                <div class="slide">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=80" alt="Night sky mountains" />
+                </div>
+            </div>
+            <div class="overlay"></div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+        <div class="slider-arrows">
+            <button class="prev-slide" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+            <button class="next-slide" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-badge">&#9733; Trusted Since 2018</div>
+            <h1>Explore Himachal<br>with <span class="highlight">Mahakal</span></h1>
+            <p>Premium taxi services & curated tour packages across Himachal Pradesh. Safe, comfortable & unforgettable journeys since 2018.</p>
+            <div class="hero-buttons">
+                <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> +91 80014 54303</a>
+                <a href="#packages" class="btn btn-outline-light">View Packages</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <div class="mouse"></div>
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker-wrap">
+        <div class="ticker">
+            <div class="ticker-inner">
+                <span>🏔️ Manali</span>
+                <span>✦</span>
+                <span>🏕️ Shimla</span>
+                <span>✦</span>
+                <span>🛕 Dharamshala</span>
+                <span>✦</span>
+                <span>🌲 Dalhousie</span>
+                <span>✦</span>
+                <span>🏜️ Spiti Valley</span>
+                <span>✦</span>
+                <span>🕍 Amritsar</span>
+                <span>✦</span>
+                <span>🧘 McLeod Ganj</span>
+                <span>✦</span>
+                <span>🏞️ Kullu</span>
+                <span>✦</span>
+                <span>🚖 24/7 Taxi Service</span>
+                <span>✦</span>
+                <span>✈️ Airport Pickup</span>
+                <span>✦</span>
+                <span>🚉 Railway Pickup</span>
+                <span>✦</span>
+                <span>📞 +91 80014 54303</span>
+                <span>✦</span>
+                <!-- DUPLICATE FOR SEAMLESS LOOP -->
+                <span>🏔️ Manali</span>
+                <span>✦</span>
+                <span>🏕️ Shimla</span>
+                <span>✦</span>
+                <span>🛕 Dharamshala</span>
+                <span>✦</span>
+                <span>🌲 Dalhousie</span>
+                <span>✦</span>
+                <span>🏜️ Spiti Valley</span>
+                <span>✦</span>
+                <span>🕍 Amritsar</span>
+                <span>✦</span>
+                <span>🧘 McLeod Ganj</span>
+                <span>✦</span>
+                <span>🏞️ Kullu</span>
+                <span>✦</span>
+                <span>🚖 24/7 Taxi Service</span>
+                <span>✦</span>
+                <span>✈️ Airport Pickup</span>
+                <span>✦</span>
+                <span>🚉 Railway Pickup</span>
+                <span>✦</span>
+                <span>📞 +91 80014 54303</span>
+                <span>✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+        <div class="about-grid">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Himachal mountains" />
+                <div class="exp-badge">
+                    <h3>7+</h3>
+                    <p>Years Excellence</p>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <span class="section-tag">About Us</span>
+                <h3>Your Trusted Travel Partner for Comfortable & Memorable Journeys</h3>
+                <p>Welcome to <strong>Mahakal Tour And Travels</strong>, your reliable travel companion based in Amb, Himachal Pradesh. We specialize in providing safe, comfortable, and affordable taxi services for local sightseeing, outstation tours, airport transfers, railway station pickups, and customized travel packages across Himachal Pradesh and North India.</p>
+                <p>With experienced drivers, well-maintained vehicles, and a commitment to customer satisfaction, we ensure every journey is smooth, secure, and enjoyable.</p>
+                <div class="about-features">
+                    <div class="about-feature"><i class="fas fa-car"></i> Premium Fleet</div>
+                    <div class="about-feature"><i class="fas fa-user-tie"></i> Expert Drivers</div>
+                    <div class="about-feature"><i class="fas fa-shield-alt"></i> Safe Travel</div>
+                    <div class="about-feature"><i class="fas fa-headset"></i> 24/7 Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section stats" id="stats">
+        <div class="stats-grid">
+            <div class="stat-item reveal">
+                <h2 class="count" data-target="50">0</h2>
+                <p>Destinations</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="count" data-target="5000">0</h2>
+                <p>Happy Travelers</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="count" data-target="98">0</h2>
+                <p>Satisfaction %</p>
+            </div>
+            <div class="stat-item reveal">
+                <h2 class="count" data-target="7">0</h2>
+                <p>Years Service</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+        <div class="section-header reveal">
+            <span class="section-tag">What We Offer</span>
+            <h2 class="section-title">Our Premium Services</h2>
+            <p class="section-subtitle">End-to-end travel solutions designed for your comfort and convenience</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-taxi"></i></div>
+                <h3>Taxi Services</h3>
+                <p>Reliable and comfortable taxi services for local and outstation travel with professional drivers.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-map-marked-alt"></i></div>
+                <h3>Tour Packages</h3>
+                <p>Customized Himachal tour packages designed for unforgettable experiences and smooth journeys.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-road"></i></div>
+                <h3>Outstation Trips</h3>
+                <p>Safe and hassle-free long-distance travel with well-maintained vehicles and expert drivers.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-hotel"></i></div>
+                <h3>Hotel Booking</h3>
+                <p>Affordable and premium hotel booking services for a comfortable and relaxing stay.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-plane-arrival"></i></div>
+                <h3>Airport Transfers</h3>
+                <p>On-time pickup and drop services ensuring smooth and stress-free airport transfers.</p>
+            </div>
+            <div class="service-card reveal">
+                <div class="shine"></div>
+                <div class="icon"><i class="fas fa-mountain"></i></div>
+                <h3>Adventure Tours</h3>
+                <p>Explore mountains, valleys, and adventure destinations with guided travel experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLEET -->
+    <section class="section" id="fleet">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Fleet</span>
+            <h2 class="section-title">Choose Your Ride</h2>
+            <p class="section-subtitle">Well-maintained vehicles for every need and budget</p>
+        </div>
+        <div class="fleet-slider">
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/swift.png" alt="Hatchback" /></div>
+                <h3>Hatchback</h3>
+                <p>Perfect for daily city rides & budget travel</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/etios.png" alt="Sedan" /></div>
+                <h3>Sedan</h3>
+                <p>Comfortable ride for 3-4 passengers with luggage</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/crysta.png" alt="SUV" /></div>
+                <h3>SUV</h3>
+                <p>Ideal for hills, family trips & long routes</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/traveller-1.png" alt="Tempo Traveller" /></div>
+                <h3>Tempo Traveller</h3>
+                <p>Best for group tours & comfortable journeys</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/dezire.png" alt="Outstation Taxi" /></div>
+                <h3>Outstation Taxi</h3>
+                <p>Travel across Himachal & North India easily</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+            <div class="fleet-card reveal">
+                <div class="img-wrap"><img src="https://dineshtravel.in/wp-content/uploads/2025/06/ionnova-1.png" alt="One Way Drop" /></div>
+                <h3>One Way Drop</h3>
+                <p>Pay only one side, no return charges</p>
+                <a href="tel:+918001454303" class="fleet-phone"><i class="fas fa-phone-alt"></i> Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section class="section" id="packages">
+        <div class="section-header reveal">
+            <span class="section-tag">Tour Packages</span>
+            <h2 class="section-title">Special Himachal & North India Tours</h2>
+            <p class="section-subtitle">Curated experiences for every kind of traveler</p>
+        </div>
+        <div class="packages-grid">
+            <div class="package-card reveal" data-package="shimla-manali">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Shimla Manali" />
+                    <span class="badge">Best Seller</span>
+                </div>
+                <div class="body">
+                    <h3>Shimla & Manali Tour</h3>
+                    <p>Experience the ultimate Himalayan getaway covering Shimla's colonial charm and Manali's adventure hubs.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="shimla-manali"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="package-card reveal" data-package="dharamshala-dalhousie">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&q=80" alt="Dharamshala" />
+                    <span class="badge">Popular</span>
+                </div>
+                <div class="body">
+                    <h3>Dharamshala & Dalhousie</h3>
+                    <p>Spiritual serenity meets colonial elegance. Explore McLeod Ganj, Khajjiar & more.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="dharamshala-dalhousie"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="package-card reveal" data-package="spiti-valley">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" alt="Spiti Valley" />
+                    <span class="badge">Epic Journey</span>
+                </div>
+                <div class="body">
+                    <h3>Kinnaur & Spiti Valley</h3>
+                    <p>The ultimate Himalayan expedition through rugged terrains, ancient monasteries & raw beauty.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="spiti-valley"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="package-card reveal" data-package="leh-ladakh">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Leh Ladakh" />
+                    <span class="badge">Bucket List</span>
+                </div>
+                <div class="body">
+                    <h3>Leh Ladakh Expedition</h3>
+                    <p>An adventure through high-altitude passes, breathtaking blue lakes & dramatic landscapes.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="leh-ladakh"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="package-card reveal" data-package="golden-triangle">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="Golden Triangle" />
+                    <span class="badge">Heritage</span>
+                </div>
+                <div class="body">
+                    <h3>Delhi Agra Jaipur</h3>
+                    <p>Immerse in rich Indian heritage with the Taj Mahal, historic Delhi & imperial Jaipur palaces.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="golden-triangle"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="package-card reveal" data-package="amritsar-dharamshala">
+                <div class="img-wrap">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80" alt="Amritsar" />
+                    <span class="badge">Spiritual</span>
+                </div>
+                <div class="body">
+                    <h3>Amritsar to Dharamshala</h3>
+                    <p>Perfect blend of spiritual serenity and mountain bliss. From the Golden City to the tranquil hills.</p>
+                    <div class="package-actions">
+                        <button class="btn btn-outline details-btn" data-package="amritsar-dharamshala"><i class="fas fa-info-circle"></i> Details</button>
+                        <a href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTINATIONS -->
+    <section class="section" id="destinations">
+        <div class="section-header reveal">
+            <span class="section-tag">Discover Himachal</span>
+            <h2 class="section-title">Best Places to Visit</h2>
+            <p class="section-subtitle">Explore the most beautiful destinations across Himachal Pradesh</p>
+        </div>
+        <div class="dest-grid">
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Shimla" />
+                <div class="info"><h3>Shimla</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Colonial charm & scenic hills</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=600&q=80" alt="Manali" />
+                <div class="info"><h3>Manali</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Snow mountains & adventure</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" alt="Dharamshala" />
+                <div class="info"><h3>Dharamshala</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Peaceful monasteries & spirituality</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600&q=80" alt="Dalhousie" />
+                <div class="info"><h3>Dalhousie</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Pine forests & colonial elegance</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=80" alt="Spiti" />
+                <div class="info"><h3>Spiti Valley</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Cold desert & ancient monasteries</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=80" alt="McLeod Ganj" />
+                <div class="info"><h3>McLeod Ganj</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Tibetan culture & stunning views</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1505144808419-1957a94ca61e?w=600&q=80" alt="Kullu" />
+                <div class="info"><h3>Kullu</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Valley of Gods & festivals</p></div>
+            </div>
+            <div class="dest-card reveal">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80" alt="Kasauli" />
+                <div class="info"><h3>Kasauli</h3><p><i class="fas fa-map-marker-alt dest-icon"></i> Quiet hill town with British-era charm</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="section" id="whyus">
+        <div class="section-header reveal">
+            <span class="section-tag">Why Choose Us</span>
+            <h2 class="section-title">Your Trusted Travel Partner</h2>
+            <p class="section-subtitle">What makes Mahakal Tour & Travels the preferred choice</p>
+        </div>
+        <div class="why-grid">
+            <div class="why-item reveal"><div class="num">01</div><div><h3>Safe & Reliable</h3><p>Professional drivers and well-maintained vehicles ensure complete safety and comfort.</p></div></div>
+            <div class="why-item reveal"><div class="num">02</div><div><h3>On-Time Service</h3><p>Punctual pickups and timely travel to keep your journey stress-free and smooth.</p></div></div>
+            <div class="why-item reveal"><div class="num">03</div><div><h3>Affordable Pricing</h3><p>Transparent pricing with no hidden charges for complete peace of mind.</p></div></div>
+            <div class="why-item reveal"><div class="num">04</div><div><h3>24/7 Support</h3><p>Round-the-clock assistance for bookings, queries, and travel help.</p></div></div>
+            <div class="why-item reveal"><div class="num">05</div><div><h3>Local Expertise</h3><p>Deep knowledge of Himachal routes, destinations, and travel planning.</p></div></div>
+            <div class="why-item reveal"><div class="num">06</div><div><h3>Premium Experience</h3><p>Clean vehicles, polite drivers, and high-quality service every time.</p></div></div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <div class="section-header reveal">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Let's Plan Your Journey</h2>
+            <p class="section-subtitle">Call us or fill the form — we'll get back to you within minutes</p>
+        </div>
+        <div class="contact-wrap">
+            <div class="contact-info reveal">
+                <div class="item">
+                    <div class="icon"><i class="fas fa-phone-alt"></i></div>
+                    <div><h4>Call Us</h4><a href="tel:+918001454303">+91 80014 54303</a></div>
+                </div>
+                <div class="item">
+                    <div class="icon"><i class="fas fa-envelope"></i></div>
+                    <div><h4>Email</h4><a href="mailto:info@mahakaltourtravel.in">info@mahakaltourtravel.in</a></div>
+                </div>
+                <div class="item">
+                    <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div><h4>Office</h4><p>Andoura, Railways Station Road, Near Sharma Travels, Amb, Himachal Pradesh 177203</p></div>
+                </div>
+                <div class="item">
+                    <div class="icon"><i class="fas fa-clock"></i></div>
+                    <div><h4>Working Hours</h4><p>24 Hours / 7 Days Available</p></div>
+                </div>
+                <div class="item">
+                    <div class="icon"><i class="fas fa-star"></i></div>
+                    <div><h4>Rating</h4><p>&#9733;&#9733;&#9733;&#9733;&#9733; Trusted Travel Partner</p></div>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label>Your Name</label>
+                    <input type="text" placeholder="Enter your name" required />
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="Enter your phone" required />
+                </div>
+                <div class="form-group">
+                    <label>Service Required</label>
+                    <select>
+                        <option>Taxi Booking</option>
+                        <option>Airport Transfer</option>
+                        <option>Railway Pickup</option>
+                        <option>Himachal Tour Package</option>
+                        <option>Outstation Trip</option>
+                        <option>Local Sightseeing</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea placeholder="Tell us about your travel plan..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">
+                    <i class="fab fa-whatsapp"></i> Send Enquiry
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">Mahakal<span>.</span></a>
+                <p>Your trusted travel partner for comfortable, safe & memorable journeys across Himachal Pradesh and North India.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#packages">Packages</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">Taxi Service</a></li>
+                    <li><a href="#">Tour Packages</a></li>
+                    <li><a href="#">Airport Transfer</a></li>
+                    <li><a href="#">Railway Pickup</a></li>
+                    <li><a href="#">Hotel Booking</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+918001454303">+91 80014 54303</a></li>
+                    <li><a href="mailto:info@mahakaltourtravel.in">info@mahakaltourtravel.in</a></li>
+                    <li><a href="#">Amb, Himachal Pradesh</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 Mahakal Tour & Travels. All rights reserved.</span>
+            <div class="footer-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CALL FAB -->
+    <a href="tel:+918001454303" class="call-fab" aria-label="Call">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <!-- WHATSAPP -->
+    <a href="https://wa.me/918001454303" target="_blank" class="whatsapp-fab" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- PACKAGE MODAL -->
+    <div id="packageModal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-header">
+                    <h2 id="modalTitle">Package Name</h2>
+                    <span id="modalBadge" class="modal-badge">Best Seller</span>
+                </div>
+                <div class="modal-grid">
+                    <div class="modal-info">
+                        <div class="modal-meta">
+                            <span><i class="fas fa-clock"></i> <strong>Duration:</strong> <span id="modalDays">N/A</span></span>
+                            <span><i class="fas fa-tag"></i> <strong>Price:</strong> <span id="modalPrice">N/A</span></span>
+                        </div>
+                        <h3><i class="fas fa-align-left"></i> Overview</h3>
+                        <p id="modalDesc"></p>
+                        <h3><i class="fas fa-route"></i> Itinerary</h3>
+                        <ul id="modalItinerary"></ul>
+                        <h3><i class="fas fa-check-circle"></i> Inclusions</h3>
+                        <ul id="modalInclusions"></ul>
+                    </div>
+                </div>
+                <div class="modal-footer" id="modalFooter">
+                    <button class="btn btn-outline share-btn" id="modalShareBtn"><i class="fas fa-share-alt"></i> Share</button>
+                    <a id="modalBookBtn" href="tel:+918001454303" class="btn btn-gold"><i class="fas fa-phone-alt"></i> Book Now</a>
+                    <!-- SHARE POPUP -->
+                    <div id="sharePopup" class="share-popup">
+                        <button data-share="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</button>
+                        <button data-share="facebook"><i class="fab fa-facebook"></i> Facebook</button>
+                        <button data-share="copy"><i class="fas fa-link"></i> Copy Link</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHATBOT -->
+    <div id="chatbot-toggle" class="chatbot-toggle" aria-label="Ask a question">
+        <span class="toggle-label" id="toggleLabel">Ask</span>
+    </div>
+
+    <div id="chatbot-panel" class="chatbot-panel">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <div class="chatbot-avatar"><i class="fas fa-robot"></i></div>
+                <div>
+                    <h4>Mahakal Assistant</h4>
+                    <span>Online</span>
+                </div>
+            </div>
+            <button id="chatbot-close" class="chatbot-close" aria-label="Close">&times;</button>
+        </div>
+        <div class="chatbot-body" id="chatbot-body">
+            <div class="chatbot-msg bot">
+                <div class="msg-content">
+                    👋 Hi! I'm the Mahakal Assistant. Ask me anything about our taxi services, tour packages, Himachal destinations, fleet, booking, or contact details!
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-footer">
+            <input type="text" id="chatbot-input" placeholder="Type your question..." autocomplete="off" />
+            <button id="chatbot-send" aria-label="Send"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
