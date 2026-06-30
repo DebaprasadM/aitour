@@ -367,11 +367,7 @@ sharePopup.querySelectorAll('button').forEach(btn => {
 
 // CHATBOT — GROQ AI Powered
 (function() {
-    const CONFIG = {
-        API_KEY: 'REPLACED',
-        MODEL: 'llama-3.1-8b-instant',
-        API_URL: 'https://api.groq.com/openai/v1/chat/completions'
-    };
+    const CONFIG = typeof AI_CONFIG !== 'undefined' ? AI_CONFIG : { API_KEY: '', MODEL: 'llama-3.1-8b-instant', API_URL: 'https://api.groq.com/openai/v1/chat/completions' };
 
     const toggleBtn = document.getElementById('chatbot-toggle');
     const panel = document.getElementById('chatbot-panel');
